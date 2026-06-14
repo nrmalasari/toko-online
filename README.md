@@ -64,3 +64,88 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+---
+
+# 📦 PRODUCT MANAGEMENT SYSTEM - TECHNICAL TEST
+
+![Laravel](https://img.shields.io/badge/Laravel-11-red?style=flat&logo=laravel)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-06B6D4?style=flat&logo=tailwind-css)
+![MySQL](https://img.shields.io/badge/MySQL-8.0-4479A1?style=flat&logo=mysql)
+![PHP](https://img.shields.io/badge/PHP-8.2-777BB4?style=flat&logo=php)
+
+## 📋 Deskripsi Aplikasi
+
+Aplikasi **Product Management System** adalah aplikasi web sederhana untuk mengelola data produk dengan fitur **CRUD (Create, Read, Update, Delete)**. Aplikasi ini dibangun menggunakan **Laravel 11** sebagai backend framework dan **Tailwind CSS** untuk tampilan yang modern dan responsif.
+
+### 🎯 Tujuan Pembuatan
+
+Aplikasi ini dibuat untuk memenuhi **Technical Test Web Development** dengan spesifikasi:
+- Framework: Laravel (minimal V.11)
+- UI Framework: Tailwind CSS
+- Database: MySQL
+- Fitur CRUD lengkap untuk manajemen produk
+
+---
+
+## ✨ Fitur Unggulan
+
+| Fitur | Deskripsi |
+|-------|-----------|
+| **List Produk** | Menampilkan semua produk dalam bentuk tabel (default) dan gallery (toggle view) |
+| **Tambah Produk** | Form dengan validasi untuk menambahkan produk baru |
+| **Edit Produk** | Mengupdate data produk yang sudah ada |
+| **Hapus Produk** | Menghapus produk dengan konfirmasi SweetAlert |
+| **Validasi Form** | Validasi server-side untuk name, price, dan stock |
+| **Format Rupiah** | Input harga otomatis terformat dengan titik (contoh: 25.000.000) |
+| **Pagination** | Menampilkan 10 produk per halaman |
+| **Statistic Cards** | Menampilkan total produk, total nilai, low stock, total stok |
+| **Responsive Design** | Tampilan optimal di desktop, tablet, dan mobile |
+| **Glassmorphism UI** | Desain modern dengan efek kaca (glass effect) |
+
+---
+
+## 📁 Struktur Database
+
+### Tabel `products`
+
+| Kolom | Tipe Data | Keterangan |
+|-------|-----------|-------------|
+| `id` | BIGINT (Primary Key, Auto Increment) | ID unik produk |
+| `name` | VARCHAR(100) | Nama produk (max 100 karakter) |
+| `description` | TEXT (nullable) | Deskripsi produk (opsional) |
+| `price` | DECIMAL(10,2) | Harga produk |
+| `stock` | INTEGER (default: 0) | Jumlah stok produk |
+| `created_at` | TIMESTAMP | Waktu data dibuat |
+| `updated_at` | TIMESTAMP | Waktu data diupdate |
+
+### Contoh Data (Seeder)
+
+| No | Nama Produk | Harga | Stok |
+|----|-------------|-------|------|
+| 1 | Laptop ASUS ROG Zephyrus | Rp 25.000.000 | 10 |
+| 2 | iPhone 15 Pro Max | Rp 22.000.000 | 15 |
+| 3 | Samsung Galaxy S24 Ultra | Rp 19.000.000 | 12 |
+| 4 | Sony WH-1000XM5 | Rp 4.500.000 | 8 |
+| 5 | Keyboard Mechanical Logitech MX | Rp 1.500.000 | 20 |
+
+---
+
+## 🚀 Cara Install & Menjalankan Aplikasi
+
+### Prasyarat
+
+Sebelum memulai, pastikan komputer Anda sudah terinstall:
+
+- [XAMPP](https://www.apachefriends.org/) (PHP 8.2+, MySQL)
+- [Composer](https://getcomposer.org/)
+- [Node.js](https://nodejs.org/) (untuk compile Tailwind)
+- [Git](https://git-scm.com/)
+
+### Langkah-langkah Instalasi
+
+#### 1. Clone Repository
+
+```bash
+git clone https://github.com/nrmalasari/toko-online.git
+cd toko-online
